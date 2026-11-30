@@ -100,7 +100,7 @@
     "postcss-url": "~10.1.4",
     "prettier": "^3.10.1",
     "replace-json-property": "^1.9.0",
-    "semantic-release": "~25.0.9",
+    "semantic-release": "~26.0.1",
     "ts-jest": "^29.4.15",
     "ts-node": "10.9.2",
     "tslib": "^2.9.1",
